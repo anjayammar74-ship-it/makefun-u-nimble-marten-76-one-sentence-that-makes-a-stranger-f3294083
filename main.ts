@@ -1,3 +1,5 @@
+// One sentence that makes a stranger smile (122 characters, gate 1-280).
+// Writes it to /output/entry.txt (falls back to ./output/entry.txt).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
